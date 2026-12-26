@@ -1,0 +1,16 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+
+# Environment secrets — NEVER commit these!
+.env
+.env.*
+!.env.example
+
+# Uploaded user files & logs
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
